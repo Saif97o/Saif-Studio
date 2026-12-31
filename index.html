@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استوديو الطباعة | Saif Studio</title>
+<meta name="description" content="عاين توزيع التصاميم والملصقات، احسب الهوامش وجهّز المستمسكات والفواتير وبطاقات المدن في استوديو سيف للطباعة.">
+<meta property="og:title" content="Saif Studio | استوديو الطباعة">
+<meta property="og:description" content="ست أدوات للتصميم والطباعة في مساحة واحدة">
+<meta property="og:image" content="https://saif97o.github.io/Saif-Studio/preview.jpg">
+<link rel="canonical" href="https://saif97o.github.io/Saif-Studio/">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="ar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="art.js" defer></script>
+<script src="studio.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand" dir="ltr"><img width="40" height="40" src="mark.svg" alt="">Saif Studio</div>
+<div class="actions"><button id="guide" data-icon="help"><span data-ar="دليل الاستخدام" data-en="Guide"></span></button><button id="theme"></button><button id="lang" data-icon="globe"><span>EN</span></button></div>
+</div></header>
+<main class="wrap">
+<div class="intro"><div><h1 data-ar="استوديو الطباعة" data-en="Print studio">استوديو الطباعة</h1><p data-ar="اختر أداة، عاين نموذجًا، ثم افتحها للعمل على ملفاتك." data-en="Choose a tool, preview a sample, then open it to work on your files."></p></div>
+<div class="ink" dir="ltr" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+<div class="bench">
+<section class="tools"><div class="line"><h2 data-ar="أدوات الاستوديو" data-en="Studio tools">أدوات الاستوديو</h2><b dir="ltr">06</b></div>
+<div id="list"></div>
+<a id="launch" href="https://saif97o.github.io/PrintLayout-Pro/"><span>فتح الأداة</span></a>
+<noscript><a href="https://saif97o.github.io/sticker-size/">الملصقات</a> · <a href="https://saif97o.github.io/PrintMargin-Pro/">البادئة</a> · <a href="https://saif97o.github.io/warqa/">ورقة</a> · <a href="https://saif97o.github.io/Invoice-Studio/">الفواتير</a> · <a href="https://saif97o.github.io/Baynana/">بيننا</a></noscript>
+</section>
+<section class="preview" id="viewer">
+<div class="line"><h2 id="title" dir="ltr">PrintLayout Pro</h2><div class="actions"><button id="rotate" data-icon="rotate"></button><button id="expand" data-icon="expand"></button></div></div>
+<div id="stage"><div id="paper"></div></div>
+<div class="line bottom"><span id="spec" dir="ltr"></span><div class="actions" dir="ltr"><button id="less" data-icon="minus"></button><button id="fit">100%</button><button id="more" data-icon="plus"></button></div></div>
+</section>
+</div>
+</main>
+<footer class="wrap" dir="ltr"><span>Designed &amp; Developed by Saif S. Seead</span><a href="https://github.com/Saif97o" id="github" data-icon="github">GitHub: @saifiv</a></footer>
+<div id="workspace" hidden><div class="line"><button id="back" data-icon="grid"><span data-ar="الأدوات" data-en="Tools"></span></button><strong id="active" dir="ltr"></strong><a id="direct" target="_blank" rel="noopener" data-icon="external"><span data-ar="فتح مستقل" data-en="Open separately"></span></a></div><div id="loading" role="status"></div></div>
+<dialog aria-labelledby="how"><div class="line"><h2 id="how" data-ar="دليل الاستخدام" data-en="Using the studio"></h2><button id="close" data-icon="x"></button></div><p data-ar="اختر المهمة من القائمة لتشاهد نموذجاً توضيحياً. كبّر الورقة أو غيّر اتجاهها لفحص التفاصيل. هذه الخيارات تخصّ المعاينة فقط." data-en="Select a task for a sample. Zoom or rotate the sheet to inspect it. These controls only affect the sample."></p><p data-ar="افتح الأداة المحددة لإضافة ملفاتك وضبط المقاسات والحفظ أو التصدير حسب خياراتها. استخدم زر الأدوات للعودة مع إبقاء ملفات الجلسة مفتوحة. الفتح المستقل يبدأ صفحة جديدة." data-en="Open the selected tool to add files, set dimensions and use its own save or export options. Use Tools to return without unloading the tool. Opening separately starts a new page."></p></dialog>
+</body></html>
