@@ -1,12 +1,21 @@
-[![Saif Studio — استوديو سيف للطباعة والتصميم](cover.jpg)](https://saif97o.github.io/Saif-Studio/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="press/night.svg">
+  <img src="press/day.svg" width="100%" alt="Saif Studio · مساحة عمل للطباعة والتصميم">
+</picture>
 
-<p align="center"><a href="https://saif97o.github.io/Saif-Studio/"><img alt="Open Saif Studio" height="44" src="https://img.shields.io/badge/Open_Saif_Studio_↗-C83710?style=for-the-badge"></a></p>
+<p dir="rtl"><strong>عاين نموذجًا ثم انتقل بين أدوات الطباعة الست في التبويب نفسه.</strong></p>
 
-<p align="center"><img src="https://img.shields.io/badge/HTML5-CSS-202326" alt="HTML5 and CSS"> <img src="https://img.shields.io/badge/JavaScript-ES2022-202326" alt="JavaScript ES2022"> <img src="https://img.shields.io/badge/RTL-LTR-202326" alt="RTL and LTR"></p>
+Inspect a sample sheet and switch between six tools in one workspace.
+
+<p align="center">
+  <a href="https://saif97o.github.io/Saif-Studio/"><img src="press/action.svg" width="360" alt="اختر مهمة · Choose a task"></a>
+</p>
+
+<p align="center"><code>HTML · CSS · JavaScript</code></p>
 
 <div dir="rtl">
 
-## [افتح استوديو سيف](https://saif97o.github.io/Saif-Studio/)
+## اختيار الأداة
 
 من حساب عدد الملصقات إلى إصدار الفاتورة، اختر إحدى المهام الست وشاهد نموذجها قبل فتح الأداة. يمكنك التنقّل بين الأدوات والرجوع إلى عملك في التبويب نفسه.
 
@@ -43,4 +52,4 @@ Self-hosted [Alexandria](alexandria-LICENSE.txt) and [DM Sans](dm-sans-LICENSE.t
 
 ---
 
-<img src="mark.svg" width="24" alt=""> Designed &amp; Developed by Saif S. Seead · [GitHub: @saifiv](https://github.com/Saif97o)
+<p align="center"><sub>Designed &amp; Developed by Saif S. Seead &nbsp; · &nbsp; GitHub: @saifiv</sub></p>
